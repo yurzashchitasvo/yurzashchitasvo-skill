@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Если вы используете этот открытый справочный навык, пожалуйста, сошлитесь на него так, как указано ниже. / If you use this open reference skill, please cite it as below."
+title: "yurzashchitasvo-skill — открытый ИИ-навык по правовой и социальной защите военнослужащих и их семей в РФ"
+type: dataset
+authors:
+  - name: "ЮрЗащитаСВО"
+    website: "https://yurzashchitasvo.ru"
+version: "1.0.0"
+date-released: "2026-12-19"
+url: "https://yurzashchitasvo.ru/spravochnik/ai-skill/"
+repository-code: "https://github.com/yurzashchitasvo/yurzashchitasvo-skill"
+license: Apache-2.0
+keywords:
+  - agent-skills
+  - claude-skills
+  - legal-reference
+  - russian-law
+  - veterans-rights
