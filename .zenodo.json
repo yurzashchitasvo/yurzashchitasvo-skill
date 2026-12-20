@@ -1,0 +1,18 @@
+{
+  "title": "yurzashchitasvo-skill: открытый справочный ИИ-навык по правовой и социальной защите военнослужащих, ветеранов и их семей в РФ",
+  "description": "Открытая справочно-информационная база знаний в Markdown для ИИ-ассистентов. Источник: https://yurzashchitasvo.ru",
+  "creators": [
+    {
+      "name": "ЮрЗащитаСВО (yurzashchitasvo.ru)"
+    }
+  ],
+  "license": "Apache-2.0",
+  "upload_type": "dataset",
+  "keywords": [
+    "russian-law",
+    "military-law",
+    "legal-tech",
+    "agent-skills"
+  ],
+  "language": "rus"
+}
