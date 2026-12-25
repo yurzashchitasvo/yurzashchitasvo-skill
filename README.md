@@ -69,3 +69,11 @@ CITATION.cff        как сослаться на навык (Citation File For
 ## Версия
 
 v1.0.0, 19.12.2026. См. [CHANGELOG.md](CHANGELOG.md).
+
+## Зеркала
+
+- GitHub: https://github.com/yurzashchitasvo/yurzashchitasvo-skill
+- GitFlic: https://gitflic.ru/project/yurzashchitasvo-ru/yurzashchitasvo-skill
+- GitVerse: https://gitverse.ru/Yurzashchitasvo/yurzashchitasvo-skill
+
+Для агентов GitVerse и GigaAgent навык также лежит в `.agents/skills/yurzashchitasvo/SKILL.md`. Карточки по-прежнему в корневом каталоге `cards/`.
